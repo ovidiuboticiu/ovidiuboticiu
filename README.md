@@ -59,7 +59,7 @@ My current interests include testing popular claims about prompts and models, ag
 
 ## AI assistance
 
-Several projects on this profile were developed **with** AI assistance, not **by** AI. Working without a research team, I use AI tools in the role that collaborators would otherwise fill: methodological discussion, protocol design, coding and code review, analysis checks, adversarial critique, and documentation.
+Independent research, assisted by AI: the question, design, decisions, runs and interpretation belong to the author. Working without a research team, I use AI tools in the role that collaborators would otherwise fill: methodological discussion, protocol design, coding and code review, analysis checks, adversarial critique, and documentation.
 
 AI outputs were not treated as an automatic source of authority. I reviewed, questioned, and worked through the generated analyses and proposals before making the corresponding research decisions.
 
@@ -86,4 +86,4 @@ Lucrez cu putere de calcul limitată, de obicei cu modele locale pe un laptop ob
 **Resurse educaționale**
 - **[Lexiconul agenților AI](https://ovidiuboticiu.github.io/lexicon-ai/)** – dicționar AI explicat în română (EN–RO), ediția a doua: 409 termeni, 21 de scenarii și 5 trasee de învățare; funcționează și fără internet.
 
-**Asistența AI.** Multe proiecte au fost realizate **cu** ajutorul AI, nu **de** AI. Lucrez fără o echipă de cercetare, iar instrumentele AI țin locul pe care l-ar avea colaboratorii: discuții de metodă, design de protocol, cod, verificări, critică și documentare. Deciziile de cercetare îmi aparțin: ce întrebări studiez, ce design aprob, ce rulez, cum interpretez rezultatele, când opresc un proiect și ce public.
+**Asistența AI.** Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului. Lucrez fără o echipă de cercetare, iar instrumentele AI țin locul pe care l-ar avea colaboratorii: discuții de metodă, design de protocol, cod, verificări, critică și documentare. Deciziile de cercetare îmi aparțin: ce întrebări studiez, ce design aprob, ce rulez, cum interpretez rezultatele, când opresc un proiect și ce public.
